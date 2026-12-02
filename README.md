@@ -4,15 +4,20 @@
 I'm currently learning web development with **Ada Developers Academy, Cohort 26**.
 <br/>
 
-I'm based in the San Francisco Bay Area, where I studied at Univeristy of California, Berkeley as a Regent's Scholar.
+I'm based in the San Francisco Bay Area, where I studied at University of California, Berkeley as a Regent's Scholar.
 
-In my most recent role, **I worked full-time as a Associate Software Engineer at **Sony PlayStation**,** where I co-owned an ML deployment pipeline serving 120M+ devices, saved $1.5M in infrastructure costs, and brought next-gen React Native to PlayStation's iconic Home UI. 
+In my most recent role, I worked full-time as an Associate Software Engineer at **Sony PlayStation**, where I co-owned an ML deployment pipeline serving 120M+ devices, saved $1.5M in infrastructure costs, and brought next-gen React Native to PlayStation's iconic Home UI.
 
 A few things I've built at Ada Developers Academy:
 - [Task List API](https://github.com/rahmamahdi25/task-list-api) - a Flask API for organizing tasks into goals, with Slack notifications
 - [Snowman Game](https://github.com/rahmamahdi25/snowman-game) - a word-guessing game that builds a snowman with each miss
 
 I am currently working in Python, JavaScript, TypeScript, React, Flask and PostgreSQL.
+
+#### Recent Contributions
+<!-- RECENT_PRS:START -->
+_This section updates automatically._
+<!-- RECENT_PRS:END -->
 
 <br/>
 
