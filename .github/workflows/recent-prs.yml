@@ -35,7 +35,7 @@ jobs:
             }' > prs.json
 
       - name: Update README
-        run: python .github/scripts/update_recent_prs.py
+        run: python update_recent_prs.py
 
       - name: Commit if changed
         run: |
