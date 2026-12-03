@@ -1,7 +1,6 @@
 <img width="1000" height="110" alt="header" src="https://github.com/user-attachments/assets/fe2c70ef-27bd-4843-948d-1f230728edcf" />
 
 ### Rahma Mahdi
-I'm currently learning web development with **Ada Developers Academy, Cohort 26**.
 <br/>
 
 I'm based in the San Francisco Bay Area, where I studied at University of California, Berkeley as a Regent's Scholar.
@@ -20,7 +19,7 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
 
 <br/>
 
-A few things I've built at Ada Developers Academy:
+I'm currently learning web development with **Ada Developers Academy, Cohort 26**.
 - [Task List API](https://github.com/rahmamahdi25/task-list-api) - a Flask API for organizing tasks into goals, with Slack notifications
 - [Snowman Game](https://github.com/rahmamahdi25/snowman-game) - a word-guessing game that builds a snowman with each miss
 
