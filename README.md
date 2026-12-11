@@ -9,12 +9,11 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
 
 #### Recent Code Contributions
 <!-- RECENT_PRS:START -->
+- **[Introduce Github Actions workflow for PRs to 'main' branch](https://github.com/Smedwar2/front-end-inspiration-board/pull/1)**  
+  [`Smedwar2/front-end-inspiration-board`](https://github.com/Smedwar2/front-end-inspiration-board) · 🟢 Open · Dec 10, 2026
 - **[Wave 04: Axios & API Integration](https://github.com/optimisty9910/task-list-front-end/pull/6)**  
   [`optimisty9910/task-list-front-end`](https://github.com/optimisty9910/task-list-front-end) · 🟣 Merged · Nov 30, 2026
   > Wave 04: Axios & API Integration This pull request integrates the React task-list frontend with the Flask Task List API using Axios.…
-- **[Consolidate CI/CD into a single workflow and gate GitHub Pages deploy on successful build](https://github.com/optimisty9910/task-list-front-end/pull/5)**  
-  [`optimisty9910/task-list-front-end`](https://github.com/optimisty9910/task-list-front-end) · 🟣 Merged · Nov 25, 2026
-  > Summary This pull request consolidates CI and deployment into a single GitHub Actions workflow and fixes the blank page on the GitHub Pages…
 <!-- RECENT_PRS:END -->
 
 <br/>
