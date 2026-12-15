@@ -20,7 +20,7 @@ jobs:
         run: |
           gh api graphql -f query='
             query {
-              search(query: "author:rahmamahdi25 is:pr is:public sort:created-desc", type: ISSUE, first: 2) {
+              search(query: "author:rahmamahdi25 is:pr is:public sort:created-desc", type: ISSUE, first: 4) {
                 nodes {
                   ... on PullRequest {
                     title
