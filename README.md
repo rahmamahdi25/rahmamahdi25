@@ -9,12 +9,12 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
 
 #### Recent Code Contributions
 <!-- RECENT_PRS:START -->
+- **[Database Schema Update & Docker PostgreSQL Setup](https://github.com/thaispbrito/back-end-inspiration-board/pull/2)**  
+  [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟢 Open · Dec 15, 2026
+  > Summary This pull request tightens the Board and Card model relationships and adds a shared Docker PostgreSQL setup, so every engineer runs…
 - **[Introduce Github Actions workflow for PRs & pushes to 'main' branch](https://github.com/thaispbrito/back-end-inspiration-board/pull/1)**  
   [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟢 Open · Dec 14, 2026
   > Summary This pull request introduces continuous integration (CI) for the project by adding a Python workflow using GitHub Actions. It also…
-- **[Introduce Github Actions workflow for PRs to 'main' branch](https://github.com/Smedwar2/front-end-inspiration-board/pull/1)**  
-  [`Smedwar2/front-end-inspiration-board`](https://github.com/Smedwar2/front-end-inspiration-board) · 🟣 Merged · Dec 10, 2026
-  > Summary This pull request introduces Continuous Integration (CI) for the React front-end application using GitHub Actions. These changes…
 <!-- RECENT_PRS:END -->
 
 <br/>
