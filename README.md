@@ -16,7 +16,7 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
   [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟣 Merged · Dec 15, 2026
   > This pull request adds a shared Docker PostgreSQL setup, so every engineer runs the same database version, name, credentials and schema…
 - **[Introduce Github Actions workflow for PRs & pushes to 'main' branch](https://github.com/thaispbrito/back-end-inspiration-board/pull/1)**  
-  [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟢 Open · Dec 14, 2026
+  [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟣 Merged · Dec 14, 2026
   > Summary This pull request introduces continuous integration (CI) for the project by adding a Python workflow using GitHub Actions. It also…
 - **[Introduce Github Actions workflow for PRs to 'main' branch](https://github.com/Smedwar2/front-end-inspiration-board/pull/1)**  
   [`Smedwar2/front-end-inspiration-board`](https://github.com/Smedwar2/front-end-inspiration-board) · 🟣 Merged · Dec 10, 2026
