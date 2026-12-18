@@ -9,6 +9,9 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
 
 #### Recent Code Contributions
 <!-- RECENT_PRS:START -->
+- **[docs: update README with Docker setup, S3 image storage, and API routes](https://github.com/thaispbrito/back-end-inspiration-board/pull/7)**  
+  [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟢 Open · Dec 18, 2026
+  > Summary Rewrites the backend README so it matches the current code on main and documents the planned S3 board image storage. Architecture…
 - **[Adds Docker test database `inspiration_board_test` for pytest suite](https://github.com/thaispbrito/back-end-inspiration-board/pull/4)**  
   [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟣 Merged · Dec 16, 2026
   > Summary This pull request adds a separate test database to the shared Docker PostgreSQL setup. Tests run against inspiration_board_test, so…
@@ -18,9 +21,6 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
 - **[Introduce Github Actions workflow for PRs & pushes to 'main' branch](https://github.com/thaispbrito/back-end-inspiration-board/pull/1)**  
   [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟣 Merged · Dec 14, 2026
   > Summary This pull request introduces continuous integration (CI) for the project by adding a Python workflow using GitHub Actions. It also…
-- **[Introduce Github Actions workflow for PRs to 'main' branch](https://github.com/Smedwar2/front-end-inspiration-board/pull/1)**  
-  [`Smedwar2/front-end-inspiration-board`](https://github.com/Smedwar2/front-end-inspiration-board) · 🟣 Merged · Dec 10, 2026
-  > Summary This pull request introduces Continuous Integration (CI) for the React front-end application using GitHub Actions. These changes…
 <!-- RECENT_PRS:END -->
 
 <br/>
