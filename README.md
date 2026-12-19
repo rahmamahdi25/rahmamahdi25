@@ -9,6 +9,9 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
 
 #### Recent Code Contributions
 <!-- RECENT_PRS:START -->
+- **[feat: Add Board Routes and Update Board Model Serialization ](https://github.com/thaispbrito/back-end-inspiration-board/pull/8)**  
+  [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟢 Open · Dec 19, 2026
+  > Summary Updated the Board model to support including its cards in the serialized response. Registered the boards blueprint in the…
 - **[docs: update README with Docker setup, S3 image storage, and API routes](https://github.com/thaispbrito/back-end-inspiration-board/pull/7)**  
   [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟢 Open · Dec 18, 2026
   > Summary Rewrites the backend README so it matches the current code on main and documents the planned S3 board image storage. Architecture…
@@ -18,9 +21,6 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
 - **[Database Schema Update & Docker PostgreSQL Setup](https://github.com/thaispbrito/back-end-inspiration-board/pull/2)**  
   [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟣 Merged · Dec 15, 2026
   > This pull request adds a shared Docker PostgreSQL setup, so every engineer runs the same database version, name, credentials and schema…
-- **[Introduce Github Actions workflow for PRs & pushes to 'main' branch](https://github.com/thaispbrito/back-end-inspiration-board/pull/1)**  
-  [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟣 Merged · Dec 14, 2026
-  > Summary This pull request introduces continuous integration (CI) for the project by adding a Python workflow using GitHub Actions. It also…
 <!-- RECENT_PRS:END -->
 
 <br/>
