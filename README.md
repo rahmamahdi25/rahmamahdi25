@@ -10,12 +10,12 @@ In my most recent role, I worked full-time as an Associate Software Engineer at 
 #### Recent Code Contributions
 <!-- RECENT_PRS:START -->
 - **[feat: Add Board Routes and Update Board Model Serialization ](https://github.com/thaispbrito/back-end-inspiration-board/pull/8)**  
-  [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟢 Open · Dec 19, 2026
-  > Summary Updated the Board model to support including its cards in the serialized response. Registered the boards blueprint in the…
+  [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟣 Merged · Dec 19, 2026
+  > Summary Updated the Board model to support including its cards in the serialized response. Added routes to create a new board, delete,…
 - **[docs: update README with Docker setup, S3 image storage, and API routes](https://github.com/thaispbrito/back-end-inspiration-board/pull/7)**  
   [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟢 Open · Dec 18, 2026
   > Summary Rewrites the backend README so it matches the current code on main and documents the planned S3 board image storage. Architecture…
-- **[Adds Docker test database `inspiration_board_test` for pytest suite](https://github.com/thaispbrito/back-end-inspiration-board/pull/4)**  
+- **[Adds test database `inspiration_board_test` for pytest suite](https://github.com/thaispbrito/back-end-inspiration-board/pull/4)**  
   [`thaispbrito/back-end-inspiration-board`](https://github.com/thaispbrito/back-end-inspiration-board) · 🟣 Merged · Dec 16, 2026
   > Summary This pull request adds a separate test database to the shared Docker PostgreSQL setup. Tests run against inspiration_board_test, so…
 - **[Database Schema Update & Docker PostgreSQL Setup](https://github.com/thaispbrito/back-end-inspiration-board/pull/2)**  
